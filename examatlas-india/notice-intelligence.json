@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T22:18:28Z",
+  "generatedAt": "2026-12-17T08:39:45Z",
   "about": "Candidate notices and text changes require human review before any date or rule is updated",
   "events": [
     {
@@ -156,7 +156,7 @@
       "agency": "uppsc",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkz0o52o77EYadVpmKbwEUn",
       "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-12-16T22:14:19Z",
+      "lastSeenAt": "2026-12-17T08:35:37Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -184,7 +184,7 @@
         "SSC CGL"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:18:28Z",
+      "checkedAt": "2026-12-17T08:39:45Z",
       "message": "Automated read unavailable; open official source",
       "lastSuccessfulAt": null
     },
@@ -197,7 +197,7 @@
         "IBPS PO"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:18:28Z",
+      "checkedAt": "2026-12-17T08:39:45Z",
       "message": "Automated read unavailable; open official source",
       "lastSuccessfulAt": "2026-12-12T17:00:50Z"
     },
@@ -210,7 +210,7 @@
         "UPSC CSE"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:18:28Z",
+      "checkedAt": "2026-12-17T08:39:45Z",
       "message": "Automated read unavailable; open official source",
       "lastSuccessfulAt": "2026-11-19T10:29:45Z"
     }
@@ -225,7 +225,7 @@
       "state": null,
       "url": "https://www.upsc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -240,7 +240,7 @@
       "state": null,
       "url": "https://ssc.gov.in/",
       "status": "limited",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 1,
@@ -255,7 +255,7 @@
       "state": null,
       "url": "https://www.ibps.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": "2026-12-12T17:00:07Z",
       "count": 0,
       "pagesChecked": 0,
@@ -270,7 +270,7 @@
       "state": null,
       "url": "https://www.rrbcdg.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -285,7 +285,7 @@
       "state": null,
       "url": "https://www.nta.ac.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": "2026-10-21T03:11:55Z",
       "count": 0,
       "pagesChecked": 0,
@@ -300,7 +300,7 @@
       "state": null,
       "url": "https://sbi.co.in/web/careers/current-openings",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": "2026-10-20T05:36:50Z",
       "count": 0,
       "pagesChecked": 0,
@@ -315,8 +315,8 @@
       "state": "Uttar Pradesh",
       "url": "https://uppsc.up.nic.in/",
       "status": "ok",
-      "checkedAt": "2026-12-16T22:14:19Z",
-      "lastSuccessfulAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
+      "lastSuccessfulAt": "2026-12-17T08:35:37Z",
       "count": 23,
       "pagesChecked": 1,
       "pagesConfigured": 1
@@ -328,13 +328,12 @@
       "scope": "state",
       "state": "Bihar",
       "url": "https://bpsc.bihar.gov.in/",
-      "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
-      "lastSuccessfulAt": "2026-12-16T13:34:35Z",
-      "count": 0,
-      "pagesChecked": 0,
-      "pagesConfigured": 1,
-      "message": "Official pages blocked automated access or did not load."
+      "status": "ok",
+      "checkedAt": "2026-12-17T08:35:37Z",
+      "lastSuccessfulAt": "2026-12-17T08:35:37Z",
+      "count": 10,
+      "pagesChecked": 1,
+      "pagesConfigured": 1
     },
     {
       "id": "mpsc",
@@ -344,7 +343,7 @@
       "state": "Maharashtra",
       "url": "https://mpsc.gov.in/",
       "status": "limited",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 1,
@@ -359,7 +358,7 @@
       "state": "Rajasthan",
       "url": "https://rpsc.rajasthan.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-16T22:14:19Z",
+      "checkedAt": "2026-12-17T08:35:37Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
