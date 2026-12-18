@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-17T19:07:00Z",
+  "generatedAt": "2026-12-18T08:27:50Z",
   "about": "Links discovered on official examination bodies. Detection time is not publication time. A notice is not proof that registration is open. Exam dates are separately checked.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "state": null,
       "url": "https://www.upsc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -26,7 +26,7 @@
       "state": null,
       "url": "https://ssc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -40,12 +40,13 @@
       "scope": "national",
       "state": null,
       "url": "https://www.ibps.in/",
-      "status": "ok",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "status": "unavailable",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": "2026-12-17T19:07:00Z",
-      "count": 30,
-      "pagesChecked": 2,
-      "pagesConfigured": 2
+      "count": 0,
+      "pagesChecked": 0,
+      "pagesConfigured": 2,
+      "message": "Official pages blocked automated access or did not load."
     },
     {
       "id": "rrb",
@@ -55,7 +56,7 @@
       "state": null,
       "url": "https://www.rrbcdg.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -70,7 +71,7 @@
       "state": null,
       "url": "https://www.nta.ac.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": "2026-10-21T03:11:55Z",
       "count": 0,
       "pagesChecked": 0,
@@ -85,7 +86,7 @@
       "state": null,
       "url": "https://sbi.co.in/web/careers/current-openings",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": "2026-10-20T05:36:50Z",
       "count": 0,
       "pagesChecked": 0,
@@ -100,8 +101,8 @@
       "state": "Uttar Pradesh",
       "url": "https://uppsc.up.nic.in/",
       "status": "ok",
-      "checkedAt": "2026-12-17T19:07:00Z",
-      "lastSuccessfulAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
+      "lastSuccessfulAt": "2026-12-18T08:27:50Z",
       "count": 21,
       "pagesChecked": 1,
       "pagesConfigured": 1
@@ -113,12 +114,13 @@
       "scope": "state",
       "state": "Bihar",
       "url": "https://bpsc.bihar.gov.in/",
-      "status": "ok",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "status": "unavailable",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": "2026-12-17T19:07:00Z",
-      "count": 10,
-      "pagesChecked": 1,
-      "pagesConfigured": 1
+      "count": 0,
+      "pagesChecked": 0,
+      "pagesConfigured": 1,
+      "message": "Official pages blocked automated access or did not load."
     },
     {
       "id": "mpsc",
@@ -128,7 +130,7 @@
       "state": "Maharashtra",
       "url": "https://mpsc.gov.in/",
       "status": "limited",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 1,
@@ -143,7 +145,7 @@
       "state": "Rajasthan",
       "url": "https://rpsc.rajasthan.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-17T19:07:00Z",
+      "checkedAt": "2026-12-18T08:27:50Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -152,6 +154,237 @@
     }
   ],
   "items": [
+    {
+      "id": "b02e679b6fa4c33963",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
+      "firstSeenAt": "2026-12-16T22:14:19Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "b3cffee06aef12d43c",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
+      "firstSeenAt": "2026-12-15T21:50:29Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "6248c04e092ed8a9b2",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
+      "firstSeenAt": "2026-12-12T17:00:07Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "13fad0abf0153941a9",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
+      "firstSeenAt": "2026-12-11T18:22:28Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "939783b540235cf363",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
+      "firstSeenAt": "2026-12-10T16:58:11Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "239f423a1a84c4e039",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2",
+      "firstSeenAt": "2026-12-09T00:49:51Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "146f16dcb664ec5a7f",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
+      "firstSeenAt": "2026-11-27T22:46:17Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "96fc2c9853afc40279",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+",
+      "firstSeenAt": "2026-11-26T23:04:20Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "286639204fa360f6ac",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rj8AIVJYBxN7",
+      "firstSeenAt": "2026-11-26T23:04:20Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "5ca75e3f079299e644",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rls+BbDBzicW",
+      "firstSeenAt": "2026-11-26T23:04:20Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "1e1cfd46f2ea533bba",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RunOQcqYfW9K",
+      "firstSeenAt": "2026-11-26T23:04:20Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "6ed87547fdf39ff4b9",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rv13cFQp166b",
+      "firstSeenAt": "2026-11-20T21:52:26Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "ff3f71469b9c5ea2fe",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "LIST OF PROVISIONALLY SELECTED CANDIDATES IN ADVT. NO. A-5/E-1/2025, ASSISTANT T",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq+iDwu2k57EW",
+      "firstSeenAt": "2026-11-18T22:06:00Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "14791bb54b83d9dbc0",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi",
+      "firstSeenAt": "2026-11-13T20:55:41Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "71a4d6bd0242fec7b1",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026",
+      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
+      "firstSeenAt": "2026-10-26T19:59:35Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "057fb654a7802e2a55",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "UPPSC Exam Calendar 2026",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
+      "firstSeenAt": "2026-10-25T07:40:15Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "e5655649c6d083b9ca",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "Click here for One Time Registration (OTR), वन टाइम रजिस्ट्रेशन (ओटीआर) के लिए यहां क्लिक करें।",
+      "url": "https://otr.pariksha.nic.in/",
+      "firstSeenAt": "2026-10-25T07:40:15Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "9056891082dbef63f0",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
+      "firstSeenAt": "2026-10-21T03:08:12Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "8a8f41ee8eaefe69ab",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH,",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjI+X70XaoE7Y",
+      "firstSeenAt": "2026-10-21T03:08:12Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "6b30f3e8f78524c608",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH,",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq",
+      "firstSeenAt": "2026-10-21T03:08:12Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
+    {
+      "id": "2d6cf08f12d231d0be",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "update",
+      "title": "CORRIGENDUM NOTICE REGARDING ADVT.NO.D-6/E-1/2025, DIRECTORATE OF UNANI UTTAR PR",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkz0o52o77EYadVpmKbwEUn",
+      "firstSeenAt": "2026-10-21T03:08:12Z",
+      "lastSeenAt": "2026-12-18T08:27:50Z"
+    },
     {
       "id": "ecc79fdcb81d4bac0a",
       "agency": "ibps",
@@ -205,72 +438,6 @@
       "title": "14 Dec 26 Link for uploading Documents by the Provisionally Shortlisted Candidates for Interview of CRP-SPL-XVI",
       "url": "https://ibpsreg.ibps.in/crpspxvimy26/docupload26/",
       "firstSeenAt": "2026-12-17T19:07:00Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "b02e679b6fa4c33963",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "CLICK HERE TO DOWNLOAD ADMIT CARD FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025(S-09/05), DATED-20/12/2026",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=ac",
-      "firstSeenAt": "2026-12-16T22:14:19Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "b3cffee06aef12d43c",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "NOTICE REGARDING EMAIL-ID OF UPPSC",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
-      "firstSeenAt": "2026-12-15T21:50:29Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "6248c04e092ed8a9b2",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "NOTICE REGARDING ANSWER KEY FOR ADVT. NO. A-1/E-1/2026, COMBINED STATE / UPPER S",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdZ7bJ9EmQn9n",
-      "firstSeenAt": "2026-12-12T17:00:07Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "13fad0abf0153941a9",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdT0mxBhStGXU",
-      "firstSeenAt": "2026-12-11T18:22:28Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "939783b540235cf363",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP/ADMIT CARD FOR ADVT. NO:-D-6/E-1/2025",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXTix3EUgE4v",
-      "firstSeenAt": "2026-12-10T16:58:11Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "239f423a1a84c4e039",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "NOTICE REGARDING DISTRICT INFORMATION SLIP / ADMIT CARD FOR ADVT. NO:D-6/E-1/202",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdTeT9v1zN0K2",
-      "firstSeenAt": "2026-12-09T00:49:51Z",
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
@@ -373,17 +540,6 @@
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
-      "id": "146f16dcb664ec5a7f",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Ruxenxa0FgCl",
-      "firstSeenAt": "2026-11-27T22:46:17Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
       "id": "92c7b4378df8fa01e1",
       "agency": "ibps",
       "scope": "national",
@@ -392,50 +548,6 @@
       "title": "IEB Direct Recruitment Drive for Management Trainees and Managers Registration From 27-Nov-2026",
       "url": "https://ibpsreg.ibps.in/iebmtmnov26/",
       "firstSeenAt": "2026-11-27T10:59:40Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "96fc2c9853afc40279",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO:-D-5/E-1/2025, PLANNING DEPARTMENT UTTAR PRADESH / JOINT DIRE",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RivHh9oXvtP+",
-      "firstSeenAt": "2026-11-26T23:04:20Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "286639204fa360f6ac",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rj8AIVJYBxN7",
-      "firstSeenAt": "2026-11-26T23:04:20Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "5ca75e3f079299e644",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rls+BbDBzicW",
-      "firstSeenAt": "2026-11-26T23:04:20Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "1e1cfd46f2ea533bba",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+RunOQcqYfW9K",
-      "firstSeenAt": "2026-11-26T23:04:20Z",
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
@@ -483,28 +595,6 @@
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
-      "id": "6ed87547fdf39ff4b9",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagldjThZjoT+Rv13cFQp166b",
-      "firstSeenAt": "2026-11-20T21:52:26Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "ff3f71469b9c5ea2fe",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "LIST OF PROVISIONALLY SELECTED CANDIDATES IN ADVT. NO. A-5/E-1/2025, ASSISTANT T",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq+iDwu2k57EW",
-      "firstSeenAt": "2026-11-18T22:06:00Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
       "id": "2e5ee153935cfdb012",
       "agency": "bpsc",
       "scope": "state",
@@ -546,17 +636,6 @@
       "title": "Key Contacts Smt. Kumari Seema Secretary 0612-2215187 bpscpat-bih@nic.in Enquiry Section 0612-2237999 bpscpat-bih@nic.in Shri Rajesh Kumar Singh Examination Controller 0612-2215187 bpscpat-bih@nic.in View All",
       "url": "https://bpsc.bihar.gov.in/contact-us/",
       "firstSeenAt": "2026-11-16T23:26:03Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "14791bb54b83d9dbc0",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "result",
-      "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi",
-      "firstSeenAt": "2026-11-13T20:55:41Z",
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
@@ -744,83 +823,6 @@
       "title": "04 Nov 24 Corrigendum Regarding CRP-Clerks-XIV",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-Clerks-XIV-28-10-2024.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "71a4d6bd0242fec7b1",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "CLICK HERE TO DOWNLOAD EXAM DISTRICT SLIP FOR ADVT. NO.-D-6/E-1/2025, CHIKITSA ADHIKARI (AYURVED) (SCREENING) EXAM- 2025, DATED-20/12/2026",
-      "url": "https://uppsc.up.nic.in/CandidatePages/Advertismentwise_DownloadDocument.aspx?inptprmtr=dc",
-      "firstSeenAt": "2026-10-26T19:59:35Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "057fb654a7802e2a55",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "UPPSC Exam Calendar 2026",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagmIqec6cDg6BUi0bxHlS/Ba",
-      "firstSeenAt": "2026-10-25T07:40:15Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "e5655649c6d083b9ca",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "Click here for One Time Registration (OTR), वन टाइम रजिस्ट्रेशन (ओटीआर) के लिए यहां क्लिक करें।",
-      "url": "https://otr.pariksha.nic.in/",
-      "firstSeenAt": "2026-10-25T07:40:15Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "9056891082dbef63f0",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, MEDICAL HEALTH AND FAMILY WELFARE DEPAR",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkIY3nIrO0zxJUy3AgqZ4Ub",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "8a8f41ee8eaefe69ab",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH,",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjI+X70XaoE7Y",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "6b30f3e8f78524c608",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "NOTICE REGARDING ADVT. NO. D-6/E-1/2025, DIRECTORATE OF AYURVEDA UTTAR PRADESH,",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjKKsih8bLTaq",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-12-17T19:07:00Z"
-    },
-    {
-      "id": "2d6cf08f12d231d0be",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "CORRIGENDUM NOTICE REGARDING ADVT.NO.D-6/E-1/2025, DIRECTORATE OF UNANI UTTAR PR",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkz0o52o77EYadVpmKbwEUn",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
       "lastSeenAt": "2026-12-17T19:07:00Z"
     },
     {
