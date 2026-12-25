@@ -1,8 +1,32 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T09:12:33Z",
+  "generatedAt": "2026-12-25T19:57:32Z",
   "about": "Candidate notices and text changes require human review before any date or rule is updated",
   "events": [
+    {
+      "id": "link-bcb78b258c48ca6a5076",
+      "type": "related-notice",
+      "title": "General Notice - Corrigendum",
+      "agency": "uppsc",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9",
+      "firstSeenAt": "2026-12-25T19:56:40Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
+      "examTags": [],
+      "status": "needs-review",
+      "summary": "Possible correction or revised notice. Specific change not independently verified."
+    },
+    {
+      "id": "link-374215f871060738f094",
+      "type": "related-notice",
+      "title": "24 Jan 2027 General Notice - Corrigendum",
+      "agency": "uppsc",
+      "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc",
+      "firstSeenAt": "2026-12-25T19:56:40Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
+      "examTags": [],
+      "status": "needs-review",
+      "summary": "Possible correction or revised notice. Specific change not independently verified."
+    },
     {
       "id": "link-2a496b1cc15ac7cfd6f9",
       "type": "related-notice",
@@ -22,7 +46,7 @@
       "agency": "uppsc",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
       "firstSeenAt": "2026-12-23T20:00:01Z",
-      "lastSeenAt": "2026-12-25T09:11:38Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -34,7 +58,7 @@
       "agency": "uppsc",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
       "firstSeenAt": "2026-12-23T20:00:01Z",
-      "lastSeenAt": "2026-12-25T09:11:38Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -94,7 +118,7 @@
       "agency": "ibps",
       "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2026-12-25T09:11:38Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -106,7 +130,7 @@
       "agency": "ibps",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA-XV_Vacancy_update2_14.11.25.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2026-12-25T09:11:38Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -118,7 +142,7 @@
       "agency": "ibps",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-Clerks-XIV-28-10-2024.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2026-12-23T20:00:01Z",
+      "lastSeenAt": "2026-12-25T19:56:40Z",
       "examTags": [],
       "status": "needs-review",
       "summary": "Possible correction or revised notice. Specific change not independently verified."
@@ -232,7 +256,7 @@
         "SSC CGL"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:12:33Z",
+      "checkedAt": "2026-12-25T19:57:32Z",
       "message": "Automated read unavailable; open official source",
       "lastSuccessfulAt": null
     },
@@ -244,10 +268,10 @@
       "examTags": [
         "IBPS PO"
       ],
-      "status": "unavailable",
-      "checkedAt": "2026-12-25T09:12:33Z",
-      "message": "Automated read unavailable; open official source",
-      "lastSuccessfulAt": "2026-12-24T20:02:34Z"
+      "status": "reading",
+      "checkedAt": "2026-12-25T19:57:32Z",
+      "message": "Document text checked; first successful read establishes baseline",
+      "lastSuccessfulAt": "2026-12-25T19:57:32Z"
     },
     {
       "id": "upsc-cse-2026",
@@ -258,7 +282,7 @@
         "UPSC CSE"
       ],
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:12:33Z",
+      "checkedAt": "2026-12-25T19:57:32Z",
       "message": "Automated read unavailable; open official source",
       "lastSuccessfulAt": "2026-11-19T10:29:45Z"
     }
@@ -273,7 +297,7 @@
       "state": null,
       "url": "https://www.upsc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -288,7 +312,7 @@
       "state": null,
       "url": "https://ssc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -303,9 +327,9 @@
       "state": null,
       "url": "https://www.ibps.in/",
       "status": "ok",
-      "checkedAt": "2026-12-25T09:11:38Z",
-      "lastSuccessfulAt": "2026-12-25T09:11:38Z",
-      "count": 36,
+      "checkedAt": "2026-12-25T19:56:40Z",
+      "lastSuccessfulAt": "2026-12-25T19:56:40Z",
+      "count": 34,
       "pagesChecked": 2,
       "pagesConfigured": 2
     },
@@ -317,7 +341,7 @@
       "state": null,
       "url": "https://www.rrbcdg.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -332,7 +356,7 @@
       "state": null,
       "url": "https://www.nta.ac.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": "2026-10-21T03:11:55Z",
       "count": 0,
       "pagesChecked": 0,
@@ -347,7 +371,7 @@
       "state": null,
       "url": "https://sbi.co.in/web/careers/current-openings",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": "2026-10-20T05:36:50Z",
       "count": 0,
       "pagesChecked": 0,
@@ -362,8 +386,8 @@
       "state": "Uttar Pradesh",
       "url": "https://uppsc.up.nic.in/",
       "status": "ok",
-      "checkedAt": "2026-12-25T09:11:38Z",
-      "lastSuccessfulAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
+      "lastSuccessfulAt": "2026-12-25T19:56:40Z",
       "count": 24,
       "pagesChecked": 1,
       "pagesConfigured": 1
@@ -376,8 +400,8 @@
       "state": "Bihar",
       "url": "https://bpsc.bihar.gov.in/",
       "status": "ok",
-      "checkedAt": "2026-12-25T09:11:38Z",
-      "lastSuccessfulAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
+      "lastSuccessfulAt": "2026-12-25T19:56:40Z",
       "count": 11,
       "pagesChecked": 1,
       "pagesConfigured": 1
@@ -390,7 +414,7 @@
       "state": "Maharashtra",
       "url": "https://mpsc.gov.in/",
       "status": "limited",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 1,
@@ -405,7 +429,7 @@
       "state": "Rajasthan",
       "url": "https://rpsc.rajasthan.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2026-12-25T09:11:38Z",
+      "checkedAt": "2026-12-25T19:56:40Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
