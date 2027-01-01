@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2027-01-01T09:55:00Z",
+  "generatedAt": "2027-01-01T21:23:04Z",
   "about": "Links discovered on official examination bodies. Detection time is not publication time. A notice is not proof that registration is open. Exam dates are separately checked.",
   "sources": [
     {
@@ -11,7 +11,7 @@
       "state": null,
       "url": "https://www.upsc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -26,7 +26,7 @@
       "state": null,
       "url": "https://ssc.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -41,8 +41,8 @@
       "state": null,
       "url": "https://www.ibps.in/",
       "status": "ok",
-      "checkedAt": "2027-01-01T09:55:00Z",
-      "lastSuccessfulAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
+      "lastSuccessfulAt": "2027-01-01T21:23:04Z",
       "count": 31,
       "pagesChecked": 2,
       "pagesConfigured": 2
@@ -55,7 +55,7 @@
       "state": null,
       "url": "https://www.rrbcdg.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -70,7 +70,7 @@
       "state": null,
       "url": "https://www.nta.ac.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": "2026-10-21T03:11:55Z",
       "count": 0,
       "pagesChecked": 0,
@@ -85,7 +85,7 @@
       "state": null,
       "url": "https://sbi.co.in/web/careers/current-openings",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": "2026-10-20T05:36:50Z",
       "count": 0,
       "pagesChecked": 0,
@@ -100,9 +100,9 @@
       "state": "Uttar Pradesh",
       "url": "https://uppsc.up.nic.in/",
       "status": "ok",
-      "checkedAt": "2027-01-01T09:55:00Z",
-      "lastSuccessfulAt": "2027-01-01T09:55:00Z",
-      "count": 13,
+      "checkedAt": "2027-01-01T21:23:04Z",
+      "lastSuccessfulAt": "2027-01-01T21:23:04Z",
+      "count": 15,
       "pagesChecked": 1,
       "pagesConfigured": 1
     },
@@ -114,7 +114,7 @@
       "state": "Bihar",
       "url": "https://bpsc.bihar.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": "2026-12-31T20:57:45Z",
       "count": 0,
       "pagesChecked": 0,
@@ -129,7 +129,7 @@
       "state": "Maharashtra",
       "url": "https://mpsc.gov.in/",
       "status": "limited",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 1,
@@ -144,7 +144,7 @@
       "state": "Rajasthan",
       "url": "https://rpsc.rajasthan.gov.in/",
       "status": "unavailable",
-      "checkedAt": "2027-01-01T09:55:00Z",
+      "checkedAt": "2027-01-01T21:23:04Z",
       "lastSuccessfulAt": null,
       "count": 0,
       "pagesChecked": 0,
@@ -154,6 +154,28 @@
   ],
   "items": [
     {
+      "id": "3069218829e6d05f5c",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)",
+      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagniDokPPNHWOFyIMVRiUUwS",
+      "firstSeenAt": "2027-01-01T21:23:04Z",
+      "lastSeenAt": "2027-01-01T21:23:04Z"
+    },
+    {
+      "id": "1a934d5cc1add4e651",
+      "agency": "uppsc",
+      "scope": "state",
+      "state": "Uttar Pradesh",
+      "kind": "result",
+      "title": "01 Feb 2027 RESULT OF ADVT. NO:-D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY) / ASSISTANT PROFESSOR GENERAL SURGERY, S-08/56",
+      "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagniDokPPNHWOKnAAF/ocbLu",
+      "firstSeenAt": "2027-01-01T21:23:04Z",
+      "lastSeenAt": "2027-01-01T21:23:04Z"
+    },
+    {
       "id": "8cb36ce1511921ef28",
       "agency": "ibps",
       "scope": "national",
@@ -162,7 +184,7 @@
       "title": "Advertisement Posted on 01 Jan, 2027",
       "url": "https://www.ibps.in/wp-content/uploads/1.ADVERTISEMENT_FOR_PROFESSOR_AND_DM-AI_APPLICATION_DEVELOPER.pdf",
       "firstSeenAt": "2027-01-01T09:55:00Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "897f250e1d2762bd06",
@@ -173,7 +195,7 @@
       "title": "Advertisement Posted on 01 Jan, 2027",
       "url": "https://www.ibps.in/wp-content/uploads/ADVERTISEMENT_FOR_EXEC_SECT__CH_HINDI_OFFICER_ON_CONTRACT_2.pdf",
       "firstSeenAt": "2027-01-01T09:55:00Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "de9908729a3b07c231",
@@ -184,7 +206,7 @@
       "title": "NABFID Recruitment of Officers (Senior Analyst Grade) On Full Term (Regular Basis) Registration From 31-Dec-2026",
       "url": "https://ibpsreg.ibps.in/nabsagnov26/",
       "firstSeenAt": "2026-12-31T09:35:31Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "3025dc63cd0df2eb43",
@@ -195,7 +217,7 @@
       "title": "NABFID Recruitment of Officers (Senior Analyst Grade) on Fixed Term Basis (On Contract) Registration From 31-Dec-2026",
       "url": "https://ibpsreg.ibps.in/naboftnov26/",
       "firstSeenAt": "2026-12-31T09:35:31Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "5a471f752cb049e0f4",
@@ -206,7 +228,7 @@
       "title": "OICL Recruitment of 596 Administrative Officers (Scale-I) Registration From 29-Dec-2026",
       "url": "https://ibpsreg.ibps.in/oiclaoapr26/",
       "firstSeenAt": "2026-12-31T09:35:31Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "e4e242a51369664bc6",
@@ -217,7 +239,7 @@
       "title": "UIICL Recruitment of Assistant Registration From 26-Dec-2026",
       "url": "https://ibpsreg.ibps.in/uiiclajul26/",
       "firstSeenAt": "2026-12-31T09:35:31Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "53d88973a91615d263",
@@ -228,7 +250,7 @@
       "title": "13 Dec 2027 RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/ASSISTANT PROFESSOR EMERGENCY MEDICINE, S-08/43",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagn3Lnqaz4gdqx9TZEVjD3pj",
       "firstSeenAt": "2026-12-26T18:56:25Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "bcb78b258c48ca6a50",
@@ -239,7 +261,7 @@
       "title": "General Notice - Corrigendum",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdU1rAfXJ9TC9",
       "firstSeenAt": "2026-12-25T19:56:40Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "374215f871060738f0",
@@ -250,7 +272,7 @@
       "title": "24 Jan 2027 General Notice - Corrigendum",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdWW7gZ/tLptc",
       "firstSeenAt": "2026-12-25T19:56:40Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "7590dfa925aaa4a272",
@@ -261,7 +283,7 @@
       "title": "RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY),",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXvQeR/EqPVi",
       "firstSeenAt": "2026-12-24T20:01:39Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "ef1aabec48eab7fe8b",
@@ -272,7 +294,7 @@
       "title": "24 Jan 2027 RESULT OF ADVT. NO. D-1/E-1/2026, MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY), ASSISTANT PROFESSOR ANESTHESIOLOGY, S-08/45",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdVM8EvZkNeAb",
       "firstSeenAt": "2026-12-24T20:01:39Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "7c41a8b2836f21eebe",
@@ -283,7 +305,7 @@
       "title": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
       "url": "https://ibpsreg.ibps.in/cabocdonov26/",
       "firstSeenAt": "2026-12-24T20:01:39Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "f3535532788b7afa94",
@@ -294,7 +316,7 @@
       "title": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
       "url": "https://ibpsreg.ibps.in/rcffodec26/",
       "firstSeenAt": "2026-12-24T20:01:39Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "4b5858a70aaea049b6",
@@ -305,7 +327,7 @@
       "title": "NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUD",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdXqjKI7cUxzE",
       "firstSeenAt": "2026-12-23T20:00:01Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "07fa76ca85be085fca",
@@ -316,7 +338,7 @@
       "title": "08 Jan 2027 NOTICE REGARDING EXTENSION OF THE LAST DATE FOR ADVT. NO. A-6/E-1/2026: U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAMINATION-2026",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYded7A36E6G0R",
       "firstSeenAt": "2026-12-23T20:00:01Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "fe5e2e677812d00d8a",
@@ -327,7 +349,7 @@
       "title": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
       "url": "https://ibpsreg.ibps.in/rcflocedec26/",
       "firstSeenAt": "2026-12-23T08:54:07Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "6ab2349a824bdd21b5",
@@ -338,7 +360,7 @@
       "title": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
       "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
       "firstSeenAt": "2026-12-23T08:54:07Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "59ce787306f1c80177",
@@ -349,7 +371,7 @@
       "title": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
       "url": "https://ibpsreg.ibps.in/ippblmay26/",
       "firstSeenAt": "2026-12-23T08:54:07Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "bfa95c47e9daab944b",
@@ -360,7 +382,7 @@
       "title": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
       "url": "https://ibpsreg.ibps.in/rcflvapdec26/",
       "firstSeenAt": "2026-12-23T08:54:07Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "1a8ad304ee380acaf2",
@@ -371,7 +393,7 @@
       "title": "Click here to view List of Candidates who are not selected in P.C.S. Examination-2022, but Qualified for Interview in P.C.S - 2022 (In Merit Order)",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagk9q6upnHHyW7Pdh9qfF6wa",
       "firstSeenAt": "2026-12-20T18:35:21Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "54f0ddf16d20e0af64",
@@ -382,7 +404,7 @@
       "title": "15 Jan 2027 NOTICE REGARDING EMAIL-ID OF UPPSC",
       "url": "https://uppsc.up.nic.in/Open_PDF.aspx?I4PnQ0tBagl8gTp44jEYdfIF8nH3Lczl",
       "firstSeenAt": "2026-12-19T18:34:32Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "5d7d95b1ddaf88ceaa",
@@ -393,7 +415,7 @@
       "title": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
       "url": "https://ibpsreg.ibps.in/nseclnove26/",
       "firstSeenAt": "2026-12-17T19:07:00Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "98f7f385aa0e1a379a",
@@ -404,7 +426,7 @@
       "title": "15 Dec 26 Provisional Allotment under Reserve List for CRP-CSA-XV",
       "url": "https://www.ibps.in/index.php/clerical-cadre-xv/",
       "firstSeenAt": "2026-12-17T19:07:00Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "b3cffee06aef12d43c",
@@ -415,7 +437,7 @@
       "title": "NOTICE REGARDING EMAIL-ID OF UPPSC",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagl8gTp44jEYdd+9RnmGGZHK",
       "firstSeenAt": "2026-12-15T21:50:29Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "bba74a6e7bfd8e996f",
@@ -426,7 +448,7 @@
       "title": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
       "url": "https://ibpsreg.ibps.in/dpaaaesep26/",
       "firstSeenAt": "2026-12-09T00:49:51Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "94fda1f8c5cc581242",
@@ -437,7 +459,7 @@
       "title": "CRP-RRBs–XIV Posted on 31 Dec, 2026",
       "url": "https://www.ibps.in/index.php/rural-bank-xiv/",
       "firstSeenAt": "2026-11-30T11:51:17Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "14791bb54b83d9dbc0",
@@ -448,7 +470,7 @@
       "title": "RESULT OF ADVT. NO. D-1/E-1/2026,MEDICAL EDUCATION DEPARTMENT U.P. (ALLOPATHY)/A",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagn3Lnqaz4gdq47NrLLiwkPi",
       "firstSeenAt": "2026-11-13T20:55:41Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "675f987a183c688016",
@@ -459,7 +481,7 @@
       "title": "CRP CSA(Customer Service Associates)",
       "url": "https://www.ibps.in/index.php/clerical-cadre/",
       "firstSeenAt": "2026-11-13T09:43:07Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "3535f5c07cf50927bf",
@@ -470,7 +492,7 @@
       "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- PO/MTs-XVI",
       "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification_CRP-PO-XVI_Final_V1_30.06.2026.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "b8fb91260eae93a731",
@@ -481,7 +503,7 @@
       "title": "01 Jul 26 Notification for Common Recruitment Process for CRP- SPL-XVI",
       "url": "https://www.ibps.in/wp-content/uploads/Detailed-Notification-CRP-SPL-XVI_Final_V1_30.06.2026.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "7a70b9ebbbb17be24f",
@@ -492,7 +514,7 @@
       "title": "30 Jun 26 Window Notification for CRP-PO/MTs -XVI and SPL-XVI",
       "url": "https://www.ibps.in/wp-content/uploads/PO_SPL_Combined_Window_CRP-XVI.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "cfb97ba40bedbe91a9",
@@ -503,7 +525,7 @@
       "title": "03 Feb 26 Notification Regarding Revised Advisory and Standard Operating Procedure (SOP) to handle the cases of PwBD",
       "url": "https://www.ibps.in/wp-content/uploads/Revised-Advisory-and-Standard-Operating-Procedure-SOP-to-handle-the-cases-of-PwBD-candidates.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "fae0208b2d63fad575",
@@ -514,7 +536,7 @@
       "title": "27 Jan 26 Notification Regarding ISO 9001:2015 Certification",
       "url": "https://www.ibps.in/wp-content/uploads/Final-ISO-IBPS-Notification-27Jan26.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "2b3e92021ebd50c6fd",
@@ -525,7 +547,7 @@
       "title": "16 Jan 26 Tentative Calendar of CRP (PSBs & RRBs) Online Examinations",
       "url": "https://www.ibps.in/wp-content/uploads/IBPS_CALENDAR_2026-27_final.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "fa296fc24e5ef65949",
@@ -536,7 +558,7 @@
       "title": "15 Jan 26 Notice dated 15.01.2026 in connection with CRP-PO/MT-XIV",
       "url": "https://www.ibps.in/wp-content/uploads/PO-MT-XIV-Notice-15.1.2026.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "dba21750667d391345",
@@ -547,7 +569,7 @@
       "title": "15 Jan 26 Notice dated 15.01.2026 in connection with CRP-SPL-XIV",
       "url": "https://www.ibps.in/wp-content/uploads/SPL-XIV-Notice-15.1.2026.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "753e313595efa92515",
@@ -558,7 +580,7 @@
       "title": "17 Nov 25 Normated Standards for Flagged Cases of Non-Genuine scores in IBPS Examinations",
       "url": "https://www.ibps.in/wp-content/uploads/NORMATED-STANDARDS-FOR-FLAGGED-CASES-OF-NON-GENUINE-SCORES.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "75731d71e4509505e5",
@@ -569,7 +591,7 @@
       "title": "15 Nov 25 Corrigendum dated 14.11.2025 in connection with CRP-CSA-XV",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA-XV_Vacancy_update2_14.11.25.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "399cbe379b767bd7cd",
@@ -580,7 +602,7 @@
       "title": "15 Nov 25 Updated Vacancies as on 14.11.2025 for Common Recruitment Process for CRP-CSA-XV",
       "url": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_14.11.2025.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "9a59ad757c4a973ca3",
@@ -591,7 +613,7 @@
       "title": "28 Oct 25 Caution Notice regarding misuse of IBPS proprietary rights",
       "url": "https://www.ibps.in/wp-content/uploads/notice-final-1.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "fe60250f8aef09cb4e",
@@ -602,7 +624,7 @@
       "title": "28 Oct 25 Updated Vacancies as on 27.10.2025 for Common Recruitment Process for CRP-CSA-XV",
       "url": "https://www.ibps.in/wp-content/uploads/CRP-CSA_XV_BANKWISE_STATEWISE_VACANCY_27.10.25.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "adaebc118e576bdee0",
@@ -613,7 +635,7 @@
       "title": "04 Nov 24 Corrigendum Regarding CRP-Clerks-XIV",
       "url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-Clerks-XIV-28-10-2024.pdf",
       "firstSeenAt": "2026-11-12T21:29:45Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "42b708a20d9fbe960e",
@@ -624,7 +646,7 @@
       "title": "CLICK HERE TO APPLY FOR ADVT.NO. A-6/E-1/2026, U.P. JUDICIAL SERVICE CIVIL JUDGE (JUNIOR DIVISION) EXAM.-2026",
       "url": "https://uppsc.up.nic.in/CandidatePages/Notifications.aspx",
       "firstSeenAt": "2026-10-26T07:54:24Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "e5655649c6d083b9ca",
@@ -635,7 +657,7 @@
       "title": "Click here for One Time Registration (OTR), वन टाइम रजिस्ट्रेशन (ओटीआर) के लिए यहां क्लिक करें।",
       "url": "https://otr.pariksha.nic.in/",
       "firstSeenAt": "2026-10-25T07:40:15Z",
-      "lastSeenAt": "2027-01-01T09:55:00Z"
+      "lastSeenAt": "2027-01-01T21:23:04Z"
     },
     {
       "id": "c4338353164ce2c4d6",
@@ -2108,28 +2130,6 @@
       "kind": "update",
       "title": "NOTICE REGARDING INTERVIEW SCHEDULE OF ADVT. NO. A-1/E-1/2025, COMBINED STATE/UP",
       "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagnQ0/TjMEfCjD3K8mMdO/t9",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-10-24T17:29:58Z"
-    },
-    {
-      "id": "3cb588bb06da33557b",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "CORRIGENDUM NOTICE REGARDING ADVT.NO.D-6/E-1/2025, DIRECTORATE OF HOMOEOPATHY UT",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkz0o52o77EYRiV9UshCHNK",
-      "firstSeenAt": "2026-10-21T03:08:12Z",
-      "lastSeenAt": "2026-10-24T17:29:58Z"
-    },
-    {
-      "id": "2997031cd6cd323b9e",
-      "agency": "uppsc",
-      "scope": "state",
-      "state": "Uttar Pradesh",
-      "kind": "update",
-      "title": "CORRIGENDUM NOTICE REGARDING ADVT.NO.D-6/E-1/2025, LABOUR DEPARTMENT UTTAR PRADE",
-      "url": "https://uppsc.up.nic.in/Open_PDF_DB.aspx?I4PnQ0tBagkz0o52o77EYeOz5T9WBNmY",
       "firstSeenAt": "2026-10-21T03:08:12Z",
       "lastSeenAt": "2026-10-24T17:29:58Z"
     }
